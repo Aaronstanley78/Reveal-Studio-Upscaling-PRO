@@ -35,6 +35,18 @@ The SeedVR 2.5 entries are SeedVR 2 weights in reduced-memory formats for the co
 
 ![List of available models](docs/images/models.png)
 
+## Built with
+
+![Languages: JavaScript 66.1%, CSS 13.8%, Python 13.0%, HTML 7.0%](docs/images/languages.svg)
+
+| Language | Used for |
+| --- | --- |
+| JavaScript | Desktop application, job queue and downloads (Electron and Node.js) |
+| Python | AI engine that runs the models (PyTorch with CUDA) |
+| HTML and CSS | User interface |
+
+The figures cover the code written for this software, without the third-party engines. The source code is not public, so GitHub does not show its own language statistics for this repository.
+
 ## Requirements
 
 - Windows 10 or 11, 64-bit
