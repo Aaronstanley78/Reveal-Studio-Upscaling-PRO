@@ -1,0 +1,54 @@
+REVEAL STUDIO UPSCALING PRO - SOFTWARE LICENSE
+Version 1.0, December 2026
+Copyright (c) 2026 Aaron Stanley. All rights reserved.
+
+In this license, "the Author" means Aaron Stanley. "The Software" means Reveal
+Studio Upscaling PRO: its program files, source code, interface, name, logo,
+images and documentation, except the third-party components in section 6.
+
+1. OWNERSHIP
+The Software belongs to the Author. It is licensed, not sold. It is not open
+source software. Every right that this license does not grant is reserved.
+
+2. AUTHORIZATION TO USE
+The Author authorizes you to install and use the official, unmodified version of
+the Software, free of charge, for personal or professional work, if you accept
+this license. Without that acceptance you have no authorization to use it.
+The videos and images you produce with the Software are yours.
+
+3. WHAT IS FORBIDDEN
+Without prior written permission from the Author, you may not:
+a) fork the Software or its repository, or publish a derived version;
+b) modify, adapt or translate the Software, or reuse its code or interface;
+c) copy, redistribute, re-upload or mirror the Software. You may share a link to
+   the official release page;
+d) sell, rent or sublicense the Software, or include it in another product or
+   service;
+e) decompile or reverse engineer the Software, except where the law gives you
+   that right despite this restriction;
+f) remove or change the Author's name, the notices, the digital signature or
+   the integrity check;
+g) use the name or the logo in a way that suggests the Author's approval.
+
+4. REPOSITORIES ON GITHUB
+Publishing a repository on GitHub does not make the Software open source. The
+Author grants no permission beyond the rights that the GitHub Terms of Service
+give to GitHub users inside GitHub. Those rights do not include permission to
+modify, build, use or distribute a forked version.
+
+5. PERMISSION AND TERMINATION
+Requests for permission go to the Author through the official repository. Only a
+written answer from the Author is a permission. If you break this license, your
+authorization ends at once, and you must stop using the Software and delete your
+copies.
+
+6. THIRD-PARTY COMPONENTS
+The Software includes or downloads components by other authors, such as FFmpeg,
+Electron, Python, the SeedVR2, VOSR and Kandinsky engines and their models. They
+keep their own licenses, listed in THIRD_PARTY_NOTICES.txt. Nothing in this
+license limits the rights that those licenses give you over those components.
+
+7. NO WARRANTY
+The Software is provided "as is", without warranty of any kind. To the extent
+the law allows, the Author is not liable for any damage that results from the
+use of the Software or from being unable to use it.
